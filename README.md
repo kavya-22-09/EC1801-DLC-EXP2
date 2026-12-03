@@ -129,7 +129,8 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
-<img width="1600" height="895" alt="image" src="https://github.com/user-attachments/assets/acc5a781-3466-4306-b39e-34bca26b5aaf" />
+<img width="1600" height="847" alt="WhatsApp Image 2026-12-03 at 9 55 38 AM" src="https://github.com/user-attachments/assets/199510e9-fee1-4877-9fab-561a7206e870" />
+
 
 
 
